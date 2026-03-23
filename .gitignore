@@ -4,3 +4,6 @@ chroma_db/
 uploads/
 __pycache__/
 *.pyc
+# Optional: uncomment to exclude generated data from git
+# data/raw/
+# data/analytics/
